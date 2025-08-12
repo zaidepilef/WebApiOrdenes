@@ -1,0 +1,81 @@
+########################################
+# Visual Studio / .NET Framework
+########################################
+
+# VS metadata
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build outputs
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+*.tlog
+*.log
+*.cache
+*.ilk
+*.pdb
+
+# Test results
+[Tt]est[Rr]esult*/
+[Bb]uild[Ll]og.*
+
+# NuGet
+packages/
+!packages/build/
+!packages/repositories.config
+*.nupkg
+project.lock.json
+*.snupkg
+
+# IIS Express (quedan dentro de .vs/, pero por si acaso)
+applicationhost.config
+
+# Publish artifacts
+**/obj/**/Package/
+**/obj/**/Release/
+**/obj/**/Debug/
+**/Properties/PublishProfiles/*.pubxml.user
+
+# ReSharper / Rider / StyleCop
+_ReSharper*/
+*.[Rr]e[Ss]harper
+*.DotSettings.user
+.idea/
+*.sln.iml
+StyleCop.Cache
+
+# VS Code (opcional mantener settings)
+.vscode/
+
+# OS (Windows)
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Node (si usas frontend dentro del mismo repo)
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+########################################
+# Proyecto WebApiOrdenes – datos runtime
+########################################
+
+# Archivos generados en ejecución (no versionar)
+App_Data/ordenes.json
+App_Data/ordenes.xml
+
+# Bases locales en App_Data (si las llegas a usar)
+App_Data/*.mdf
+App_Data/*.ldf
+
+# Otros temporales
+*.tmp
+*.temp
+*.svclog
