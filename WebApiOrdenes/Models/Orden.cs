@@ -29,8 +29,9 @@ namespace WebApiOrdenes.Models
         [Range(1, int.MaxValue, ErrorMessage = "Cantidad debe ser >= 1")]
         public int Cantidad { get; set; }
 
-        [Range(typeof(decimal), "0.0", "79228162514264337593543950335", ErrorMessage = "PrecioUnitario debe ser >= 0")]
+  
         public decimal PrecioUnitario { get; set; }
+
 
         public decimal Subtotal => Cantidad * PrecioUnitario;
     }

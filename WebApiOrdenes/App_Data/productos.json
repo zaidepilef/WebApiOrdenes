@@ -1,0 +1,44 @@
+[
+  {
+    "Id": "f727435e-9439-44a6-94c7-850b65881580",
+    "Nombre": "Teclado Mecánico",
+    "Descripcion": "Switches azules, layout US",
+    "Precio": 39990.0,
+    "Stock": 25
+  },
+  {
+    "Id": "0980d74e-bb65-4d8a-b14a-01215f09f12f",
+    "Nombre": "Teclado Mecánico",
+    "Descripcion": "Switches azules, layout US",
+    "Precio": 39990.0,
+    "Stock": 25
+  },
+  {
+    "Id": "310d180e-bf6e-4187-bb79-7a1b1c3ead7d",
+    "Nombre": "Teclado Mecánico",
+    "Descripcion": "Switches azules, layout US",
+    "Precio": 39990.0,
+    "Stock": 25
+  },
+  {
+    "Id": "847c60a3-83f0-4bc7-89eb-88259113e0cd",
+    "Nombre": "Teclado Mecánico",
+    "Descripcion": "Switches azules, layout US",
+    "Precio": 39990.0,
+    "Stock": 25
+  },
+  {
+    "Id": "acde4639-d238-4938-9103-dc54860b6682",
+    "Nombre": "Teclado Mecánico",
+    "Descripcion": "Switches azules, layout US",
+    "Precio": 39990.0,
+    "Stock": 25
+  },
+  {
+    "Id": "fed8c94b-7236-4e17-ae3b-9da78ad57702",
+    "Nombre": "Teclado Mecánico",
+    "Descripcion": "Switches azules, layout US",
+    "Precio": 39990.0,
+    "Stock": 25
+  }
+]

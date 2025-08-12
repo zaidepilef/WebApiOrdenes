@@ -13,7 +13,7 @@ namespace WebApiOrdenes.Models
         [Required]
         public DateTime Fecha { get; set; }
 
-        [Required, MinLength(1)]
+        [Required]
         public List<CrearOrdenItemDto> Items { get; set; }
     }
 
@@ -25,7 +25,8 @@ namespace WebApiOrdenes.Models
         [Range(1, int.MaxValue)]
         public int Cantidad { get; set; }
 
-        [Range(typeof(decimal), "0.0", "79228162514264337593543950335")]
+        // Cambiado "0.0" -> "0"
+        [Range(typeof(decimal), "0", "79228162514264337593543950335", ErrorMessage = "PrecioUnitario debe ser >= 0")]
         public decimal PrecioUnitario { get; set; }
     }
 }

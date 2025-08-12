@@ -1,0 +1,45 @@
+<?xml version="1.0"?>
+<ArrayOfProducto xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Producto>
+    <Id>f727435e-9439-44a6-94c7-850b65881580</Id>
+    <Nombre>Teclado Mecánico</Nombre>
+    <Descripcion>Switches azules, layout US</Descripcion>
+    <Precio>39990</Precio>
+    <Stock>25</Stock>
+  </Producto>
+  <Producto>
+    <Id>0980d74e-bb65-4d8a-b14a-01215f09f12f</Id>
+    <Nombre>Teclado Mecánico</Nombre>
+    <Descripcion>Switches azules, layout US</Descripcion>
+    <Precio>39990</Precio>
+    <Stock>25</Stock>
+  </Producto>
+  <Producto>
+    <Id>310d180e-bf6e-4187-bb79-7a1b1c3ead7d</Id>
+    <Nombre>Teclado Mecánico</Nombre>
+    <Descripcion>Switches azules, layout US</Descripcion>
+    <Precio>39990</Precio>
+    <Stock>25</Stock>
+  </Producto>
+  <Producto>
+    <Id>847c60a3-83f0-4bc7-89eb-88259113e0cd</Id>
+    <Nombre>Teclado Mecánico</Nombre>
+    <Descripcion>Switches azules, layout US</Descripcion>
+    <Precio>39990</Precio>
+    <Stock>25</Stock>
+  </Producto>
+  <Producto>
+    <Id>acde4639-d238-4938-9103-dc54860b6682</Id>
+    <Nombre>Teclado Mecánico</Nombre>
+    <Descripcion>Switches azules, layout US</Descripcion>
+    <Precio>39990</Precio>
+    <Stock>25</Stock>
+  </Producto>
+  <Producto>
+    <Id>fed8c94b-7236-4e17-ae3b-9da78ad57702</Id>
+    <Nombre>Teclado Mecánico</Nombre>
+    <Descripcion>Switches azules, layout US</Descripcion>
+    <Precio>39990</Precio>
+    <Stock>25</Stock>
+  </Producto>
+</ArrayOfProducto>

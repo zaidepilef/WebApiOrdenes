@@ -1,0 +1,49 @@
+<?xml version="1.0"?>
+<ArrayOfOrden xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Orden>
+    <Id>b7e696b9-0cff-4bdd-acea-84776a704442</Id>
+    <Cliente>Acme Ltda.</Cliente>
+    <Fecha>2025-08-12T12:00:00-04:00</Fecha>
+    <Items>
+      <OrdenItem>
+        <Producto>Teclado</Producto>
+        <Cantidad>2</Cantidad>
+        <PrecioUnitario>15990</PrecioUnitario>
+      </OrdenItem>
+      <OrdenItem>
+        <Producto>Servicio</Producto>
+        <Cantidad>1</Cantidad>
+        <PrecioUnitario>0</PrecioUnitario>
+      </OrdenItem>
+      <OrdenItem>
+        <Producto>Mouse</Producto>
+        <Cantidad>1</Cantidad>
+        <PrecioUnitario>9990.5</PrecioUnitario>
+      </OrdenItem>
+    </Items>
+    <Total>41970.5</Total>
+  </Orden>
+  <Orden>
+    <Id>37542fec-b909-44be-84a0-a22af5112880</Id>
+    <Cliente>Acme Ltda.</Cliente>
+    <Fecha>2025-08-12T12:00:00-04:00</Fecha>
+    <Items>
+      <OrdenItem>
+        <Producto>Teclado</Producto>
+        <Cantidad>2</Cantidad>
+        <PrecioUnitario>15990</PrecioUnitario>
+      </OrdenItem>
+      <OrdenItem>
+        <Producto>Servicio</Producto>
+        <Cantidad>1</Cantidad>
+        <PrecioUnitario>0</PrecioUnitario>
+      </OrdenItem>
+      <OrdenItem>
+        <Producto>Mouse</Producto>
+        <Cantidad>1</Cantidad>
+        <PrecioUnitario>9990.5</PrecioUnitario>
+      </OrdenItem>
+    </Items>
+    <Total>41970.5</Total>
+  </Orden>
+</ArrayOfOrden>
